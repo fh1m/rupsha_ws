@@ -240,14 +240,14 @@ read about 3 % long ([measured bars §3](.claude/context/measured-bars.md#3-gaze
 
 ```bash
 # build, lint, everything that is not Gazebo
-sudo -u fh1m bash -lc 'cd /home/fh1m/tmp/rupsha_ws && source /opt/ros/jazzy/setup.bash && ./build_rupsha.sh && source install/setup.bash && /opt/rupsha-venv/bin/ruff check . && /opt/rupsha-venv/bin/python -m pytest -q -m "not gazebo"'
+source /opt/ros/jazzy/setup.bash && ./build_rupsha.sh && source install/setup.bash && ruff check . && python -m pytest -q -m "not gazebo"
 
 # the closed loops. Headless. The Gazebo window drops the sim to about 0.4× real time
 # and is only for a person who wants to watch.
-sudo -u fh1m bash -lc 'cd /home/fh1m/tmp/rupsha_ws && source /opt/ros/jazzy/setup.bash && source install/setup.bash && export GZ_VERSION=harmonic && /opt/rupsha-venv/bin/python -m pytest -q -m gazebo src/rupsha_sim'
+source /opt/ros/jazzy/setup.bash && source install/setup.bash && export GZ_VERSION=harmonic && python -m pytest -q -m gazebo src/rupsha_sim
 
 # the Ackermann plant and the board contract. This is the default sim.
-sudo -u fh1m bash -lc 'cd /home/fh1m/tmp/rupsha_ws && source /opt/ros/jazzy/setup.bash && source install/setup.bash && export GZ_VERSION=harmonic ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST && ros2 launch rupsha_sim sim.launch.py headless:=true'
+source /opt/ros/jazzy/setup.bash && source install/setup.bash && export GZ_VERSION=harmonic ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST && ros2 launch rupsha_sim sim.launch.py headless:=true
 
 ```
 
