@@ -11,6 +11,8 @@ from __future__ import annotations
 
 import math
 
+from rupsha_control.manifest import Topics
+
 WHEELBASE_M = 0.12
 TRACK_M = 0.094
 WHEEL_RADIUS_M = 0.02
@@ -28,8 +30,8 @@ SPEED_LIMIT_MMS = 1000.0
 # Nominal 3S pack. The sim has no cells to measure.
 BATTERY_V = 11.1
 
-BOARD_COMMAND = '/rupsha/board/command'
-BOARD_STATE = '/rupsha/board/state'
+BOARD_COMMAND = Topics.BOARD_COMMAND
+BOARD_STATE = Topics.BOARD_STATE
 DRIVE_COMMAND = '/drive_velocity/commands'
 STEER_COMMAND = '/steer_position/commands'
 

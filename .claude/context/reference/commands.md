@@ -171,4 +171,6 @@ NaN means absent. It never means zero.
 | `wheel_speeds` | `/rupsha/wheel_speeds` |
 | `camera_front` | `/rupsha/camera/front/image_raw` |
 | `camera_front_info` | `/rupsha/camera/front/camera_info` |
+| `board_command` | `/rupsha/board/command` |
+| `board_state` | `/rupsha/board/state` |
 | `loop_rates` | `/diagnostics` |

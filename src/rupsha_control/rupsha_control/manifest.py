@@ -92,6 +92,8 @@ class Topics:
     WHEEL_SPEEDS = '/rupsha/wheel_speeds'
     CAMERA_FRONT = '/rupsha/camera/front/image_raw'
     CAMERA_FRONT_INFO = '/rupsha/camera/front/camera_info'
+    BOARD_COMMAND = '/rupsha/board/command'
+    BOARD_STATE = '/rupsha/board/state'
     LOOP_RATES = '/diagnostics'
 
 

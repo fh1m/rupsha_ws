@@ -290,4 +290,6 @@ topics:
   wheel_speeds:     /rupsha/wheel_speeds        # reserved: wheel odometry once the drive board reports it
   camera_front:     /rupsha/camera/front/image_raw
   camera_front_info: /rupsha/camera/front/camera_info
+  board_command:    /rupsha/board/command       # the Ackermann board, simulated today
+  board_state:      /rupsha/board/state
   loop_rates:       /diagnostics
